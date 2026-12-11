@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nikkah and Rukhsati Invitation</title>
+<meta name="claude:search" content="A digital Pakistani Muslim wedding invitation for a Nikkah and Rukhsati ceremony. Guests open arched doors, read the invitation, see timings and a countdown, and get directions. Ivory, blush and champagne gold with flowers, falling petals and Islamic geometry.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf6ee;--blush:#f4dfdc;--card:#fffdf8;--ink:#4a342f;--gold:#b8924a;--deep:#7a5a1e;--rose:#d99a9c;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#241a1c;--blush:#352427;--card:#2d2123;--ink:#f6e9dc;--deep:#e2c383}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#241a1c;--blush:#352427;--card:#2d2123;--ink:#f6e9dc;--deep:#e2c383}
+*{box-sizing:border-box;margin:0;padding:0}
+html{height:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:500 1.15rem/1.65 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:hidden}
+section{padding:4.5rem 1.1rem;position:relative}
+section:nth-of-type(even){background-color:var(--blush)}
+.pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23b8924a' stroke-opacity='.16'%3E%3Cpath d='M20 20h32v32H20zM36 13.4 58.6 36 36 58.6 13.4 36zM0 36h13.4M58.6 36H72M36 0v13.4M36 58.6V72'/%3E%3C/svg%3E")}
+.arch{max-width:34rem;margin:auto;background:var(--card);border:1px solid var(--gold);border-radius:50% 50% 14px 14px/11rem 11rem 14px 14px;padding:4.5rem 1.4rem 3rem;outline:1px solid var(--gold);outline-offset:7px;position:relative;box-shadow:0 20px 60px #7a5a1e1f}
+.box{max-width:34rem;margin:auto}
+h1,h2,.script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--deep);line-height:1.3}
+h1{font-size:clamp(2.8rem,13vw,4.4rem)}
+h2{font-size:clamp(2.5rem,10vw,3.4rem);margin-bottom:1.2rem}
+.arabic{font:400 clamp(1.5rem,6.5vw,2.2rem)/2 Amiri,serif;color:var(--deep);direction:rtl}
+.urdu{font:400 1.6rem/2.4 "Noto Nastaliq Urdu",serif;color:var(--deep);direction:rtl}
+.big{font-size:1.5rem;font-weight:600}
+.rule{width:9rem;height:10px;margin:1.4rem auto;background:linear-gradient(var(--gold),var(--gold)) center/100% 1px no-repeat;position:relative}
+.rule:after{content:"";position:absolute;left:calc(50% - 5px);top:0;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.btn{display:inline-block;margin:.4rem;padding:.8rem 1.7rem;border-radius:99px;border:1px solid var(--deep);background:var(--deep);color:var(--bg);font:600 1.1rem "Cormorant Garamond",serif;text-decoration:none;cursor:pointer;transition:transform .25s}
+.btn.alt{background:none;color:var(--deep)}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.flower{display:block;margin:0 auto;width:min(15rem,70%)}
+.corner{position:absolute;width:7rem;bottom:-1.6rem;left:-.8rem}
+.corner.r{left:auto;right:-.8rem;transform:scaleX(-1)}
+dl{margin:1.5rem 0}
+dl div{display:flex;justify-content:space-between;border-bottom:1px dotted var(--gold);padding:.6rem 0}
+dd{font-weight:600}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:30rem;margin:auto}
+.count div{background:var(--card);border:1px solid var(--gold);border-radius:99px 99px 12px 12px;padding:1.4rem 0 .8rem;font-size:1rem}
+.count b{display:block;font-size:clamp(1.7rem,8vw,2.6rem);color:var(--deep);font-variant-numeric:lining-nums tabular-nums;line-height:1.1}
+#welcome{position:fixed;inset:0;z-index:20;display:flex;overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 1.5rem) 1.4rem 1.5rem;transition:opacity .9s .6s,visibility 0s 1.5s}
+.door{position:fixed;top:0;bottom:0;width:50.2%;background-color:var(--blush);transition:transform 1.4s cubic-bezier(.7,0,.25,1)}
+.door.l{left:0;border-right:1px solid var(--gold)}.door.r{right:0;border-left:1px solid var(--gold)}
+#welcome .arch{width:100%;margin:auto;animation:rise 1.4s ease both}
+.open #welcome{opacity:0;visibility:hidden}
+.open .door.l{transform:translateX(-100%)}.open .door.r{transform:translateX(100%)}
+body:not(.open){height:100%;overflow:hidden}
+.petal{position:fixed;top:-5vh;z-index:25;width:11px;height:15px;border-radius:80% 0 80% 50%;background:var(--rose);opacity:.5;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(70px,112vh) rotate(420deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+@keyframes sway{50%{transform:rotate(3deg)}}
+.sway{animation:sway 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.petal{display:none}}
+</style>
+</head>
+<body>
+
+<div id="welcome">
+  <div class="door l pattern"></div><div class="door r pattern"></div>
+  <div class="arch">
+    <p class="arabic" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <p><em>Bismillah-ir-Rahman-ir-Raheem</em></p>
+    <svg class="flower sway" viewBox="0 0 240 90" aria-hidden="true"></svg>
+    <p class="urdu" lang="ur">دعوتِ نکاح و رخصتی</p>
+    <p style="margin-bottom:1.2rem">You are warmly invited to share in our family’s joy.</p>
+    <button class="btn" id="open">Open Invitation</button>
+  </div>
+</div>
+
+<main>
+<section class="pattern">
+  <div class="arch">
+    <p data-k="opening"></p>
+    <div class="rule"></div>
+    <p data-k="blessing"></p>
+    <p class="big" data-k="host"></p>
+    <p>cordially invites you to the</p>
+    <p class="big" data-k="event"></p>
+    <p data-k="relation"></p>
+    <p class="script" style="font-size:clamp(3.6rem,18vw,5.5rem)" data-k="child"></p>
+    <p class="script" style="font-size:2.4rem" data-k="bride"></p>
+    <p>with</p>
+    <h1 data-k="groom"></h1>
+    <p data-k="father"></p>
+    <div class="rule"></div>
+    <p class="big" data-k="date"></p>
+    <svg class="flower corner" viewBox="0 0 240 90" aria-hidden="true"></svg>
+    <svg class="flower corner r" viewBox="0 0 240 90" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<section>
+  <h2>The Celebration</h2>
+  <div id="events"></div>
+</section>
+
+<section class="pattern">
+  <h2>Counting the Days</h2>
+  <div class="count" id="count">
+    <div><b>0</b>Days</div><div><b>0</b>Hours</div><div><b>0</b>Minutes</div><div><b>0</b>Seconds</div>
+  </div>
+  <p id="note" style="margin-top:1.2rem">Until gathering time, Pakistan Standard Time</p>
+</section>
+
+<section>
+  <h2>Venue</h2>
+  <div class="box">
+    <svg width="46" height="60" viewBox="0 0 24 32" fill="none" stroke="#b8924a" stroke-width="1.3" aria-hidden="true"><path d="M12 31S2 19 2 12a10 10 0 0120 0c0 7-10 19-10 19z"/><circle cx="12" cy="12" r="3.5"/></svg>
+    <p class="big" data-k="venue" style="margin:1rem 0 1.5rem"></p>
+    <a class="btn" id="dir" target="_blank" rel="noopener">Get Directions</a>
+    <a class="btn alt" id="map" target="_blank" rel="noopener">View on Google Maps</a>
+  </div>
+</section>
+
+<section class="pattern">
+  <div class="arch">
+    <h2>Awaiting You</h2>
+    <p class="big" data-k="host"></p>
+    <p data-k="awaiting"></p>
+    <div class="rule"></div>
+    <p>Your presence and prayers will be an honour and a blessing for our family.</p>
+    <div id="phones" style="margin-top:1.5rem"></div>
+  </div>
+</section>
+
+<section>
+  <div class="box">
+    <svg class="flower sway" viewBox="0 0 240 90" aria-hidden="true"></svg>
+    <h2>Thank You</h2>
+    <p class="urdu" lang="ur">جزاک اللہ خیراً</p>
+    <p>May Allah bless this union with love, mercy and happiness. Ameen.</p>
+  </div>
+</section>
+</main>
+
+<script>
+/* ===== EDIT YOUR WEDDING DETAILS HERE ===== */
+const W = {
+  opening: "In the name of Allah, the most gracious, the most merciful.",
+  blessing: "With the blessing of Allah and the love of families,",
+  host: "Mrs. Syed Akhlaq Ali",
+  event: "Nikkah and Rukhsati Ceremony",
+  relation: "of her beloved",
+  child: "Daughter",
+  bride: "",   // type the bride's name here to show it
+  groom: "Yasir Rehman Ahmed",
+  father: "S/O. Shakeel Ahmed",
+  date: "Friday, 15 January 2027",
+  venue: "Iqbal Arcade, AR Raheem Ballroom-A, 2nd floor, Liaquatabad No. 10",
+  awaiting: "All Family Members",
+  countdownTo: "2027-01-15T20:00:00+05:00",
+  mapSearch: "Iqbal Arcade, AR Raheem Ballroom, Liaquatabad No. 10, Karachi",
+  phones: ["0317-1263817", "0344-2056015"],
+  // Add another object to show Mehndi, Barat or Walima
+  events: [{ name: "Nikkah and Rukhsati Ceremony", date: "Friday, 15 January 2027",
+    venue: "Iqbal Arcade, AR Raheem Ballroom-A, 2nd floor, Liaquatabad No. 10",
+    times: [["Gathering","8:00 PM"], ["Dinner","9:00 PM"], ["Rukhsati","11:00 PM"]] }]
+};
+/* ========================================== */
+
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+$$("[data-k]").forEach(e => { e.textContent = W[e.dataset.k]; e.hidden = !W[e.dataset.k]; });
+$("#events").innerHTML = W.events.map(e => `<div class="arch" style="margin-bottom:2rem"><p class="big">${e.name}</p><p>${e.date}</p><dl>${e.times.map(([a,b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><p>${e.venue}</p></div>`).join("");
+$("#phones").innerHTML = W.phones.map(p => `<a class="btn alt" href="tel:${p.replace(/\D/g,"")}">Call ${p}</a>`).join("");
+const q = encodeURIComponent(W.mapSearch);
+$("#dir").href = "https://www.google.com/maps/dir/?api=1&destination=" + q;
+$("#map").href = "https://www.google.com/maps/search/?api=1&query=" + q;
+
+/* original flower spray */
+const petals = (x,y,r,n,c) => Array.from({length:n},(_,i) => `<ellipse cx="${x}" cy="${y-r/2}" rx="${r*.38}" ry="${r*.62}" fill="${c}" opacity=".75" transform="rotate(${i*360/n} ${x} ${y})"/>`).join("");
+const bloom = (x,y,r) => petals(x,y,r,8,"#d99a9c") + petals(x,y,r*.6,5,"#f3cbc6") + `<circle cx="${x}" cy="${y}" r="${r*.18}" fill="#b8924a"/>`;
+const leaves = [[75,52,-60],[58,42,20],[40,55,-45],[165,52,60],[182,42,-20],[200,55,45],[100,62,-100],[140,62,100]]
+  .map(([x,y,a]) => `<path d="M${x} ${y}q-9-13 0-27q9 14 0 27" fill="#9a9a72" opacity=".8" transform="rotate(${a} ${x} ${y})"/>`).join("");
+const spray = `<path d="M15 52Q70 35 120 55T225 52" fill="none" stroke="#b8924a"/>${leaves}${bloom(120,48,26)}${bloom(80,56,16)}${bloom(160,56,16)}${bloom(35,48,8)}${bloom(205,48,8)}`;
+$$("svg.flower").forEach(s => s.innerHTML = spray);
+
+for (let i = 0; i < 14; i++) {
+  const p = document.createElement("i");
+  p.className = "petal";
+  p.style.cssText = `left:${Math.random()*100}%;animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;
+  document.body.append(p);
+}
+
+$("main").inert = true;
+$("#open").onclick = () => { scrollTo(0,0); document.body.classList.add("open"); $("main").inert = false; };
+
+function tick() {
+  let s = Math.max(0, Math.floor((new Date(W.countdownTo) - Date.now()) / 1000));
+  if (!s) $("#note").textContent = "The blessed day has arrived. Alhamdulillah!";
+  [86400,3600,60,1].forEach((u,i) => { $$("#count b")[i].textContent = Math.floor(s/u); s %= u; });
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
